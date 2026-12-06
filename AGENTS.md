@@ -9,6 +9,7 @@ Personal dotfiles repository managed with **GNU Stow**. Each top-level directory
 Consistently use Catppuccin Mocha for all tools, unless otherwise specified.
 
 ## Organization
+/agents # harness-agnostic agent skills (~/.agents/skills)
 /backgrounds # pngs for desktop background 
 /clipse # 
 /ghostty # terminal emulator
@@ -26,6 +27,7 @@ Consistently use Catppuccin Mocha for all tools, unless otherwise specified.
 /skhd # Hotkey daemon for MacOS (keybindings)
 /starship # Cross-shell prompt customization
 /swaync # Notification daemon for wayland
+/t3 # T3 Code settings, keybindings, and themes
 /tmux # Terminal multiplexer config
 /waybar # Status bar for wayland compositors 
 /wofi # Application launcher for wayland

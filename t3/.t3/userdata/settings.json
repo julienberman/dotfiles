@@ -1,0 +1,55 @@
+{
+  "favorites": [
+    {
+      "provider": "opencode",
+      "model": "anthropic/claude-opus-5-5"
+    }
+  ],
+  "projectSettingsOverrides": {
+    "75cfbeda-4edd-494c-a3fe-842d78f1b3a0": {
+      "defaultModelSelection": {
+        "instanceId": "opencode",
+        "model": "openai/gpt-6-astra"
+      }
+    }
+  },
+  "projectSettingsFolded": true,
+  "providerDisplayNamesMigrated": true,
+  "githubStarPromptDismissed": true,
+  "idleCompaction": "onReturn",
+  "providerInstances": {
+    "codex": {
+      "driver": "codex",
+      "enabled": false,
+      "config": {
+        "binaryPath": "codex",
+        "homePath": "",
+        "shadowHomePath": "",
+        "customModels": []
+      }
+    },
+    "claudeAgent": {
+      "driver": "claudeAgent",
+      "enabled": false,
+      "config": {
+        "binaryPath": "claude",
+        "homePath": "",
+        "customModels": [],
+        "launchArgs": ""
+      }
+    },
+    "grok": {
+      "driver": "grok",
+      "enabled": false,
+      "config": {
+        "binaryPath": "grok",
+        "customModels": []
+      }
+    },
+    "opencode": {
+      "driver": "opencode",
+      "enabled": true,
+      "usageAccess": "allowed"
+    }
+  }
+}
