@@ -89,5 +89,21 @@
       "displayName": "Antigravity",
       "enabled": true
     }
+  },
+  "mcpServers": {
+    "context7": {},
+    "railway": {},
+    "datadog": {},
+    "snowflake": {},
+    "metabase": {},
+    "launch_darkly": {},
+    "semaphore": {},
+    "playwright": {},
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest", "--extension"],
+      "environment": {
+        "PLAYWRIGHT_MCP_EXECUTABLE_PATH": "/Applications/Helium.app/Contents/MacOS/Helium"
+      }
+    }
   }
 }
