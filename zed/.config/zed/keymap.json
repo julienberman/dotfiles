@@ -1,0 +1,84 @@
+// keymap: Zed keybindings, mirrored from nvim where possible
+[
+  // ###### PANE NAVIGATION ######
+  {
+    "context": "(VimControl && !menu) || Dock",
+    "bindings": {
+      "ctrl-h": "workspace::ActivatePaneLeft",
+      "ctrl-j": "workspace::ActivatePaneDown",
+      "ctrl-k": "workspace::ActivatePaneUp",
+      "ctrl-l": "workspace::ActivatePaneRight"
+    }
+  },
+
+  // ###### NORMAL MODE ######
+  {
+    "context": "vim_mode == normal && !menu",
+    "bindings": {
+      "escape": ["action::Sequence", ["editor::Cancel", "buffer_search::Dismiss"]],
+      "ctrl-d": ["action::Sequence", ["vim::ScrollDown", "editor::ScrollCursorCenter"]],
+      "ctrl-u": ["action::Sequence", ["vim::ScrollUp", "editor::ScrollCursorCenter"]],
+      "tab": "pane::ActivateNextItem",
+      "shift-tab": "pane::ActivatePreviousItem",
+
+      // lsp
+      "g r": "editor::FindAllReferences",
+      "g r a": null,
+      "g r i": null,
+      "g r n": null,
+      "g r r": null,
+      "g r t": null,
+      "g i": "editor::GoToImplementation",
+      "space r n": "editor::Rename",
+      "space c a": "editor::ToggleCodeActions",
+      "space f": "editor::Format",
+      "space q": "diagnostics::Deploy",
+
+      // picker
+      "space space": "tab_switcher::Toggle",
+      "space /": "buffer_search::Deploy",
+      "space s d": "diagnostics::Deploy",
+      "space s f": "file_finder::Toggle",
+      "space s g": "pane::DeploySearch",
+      "space s k": "zed::OpenKeymap",
+      "space s s": "command_palette::Toggle",
+      "space s w": "pane::DeploySearch",
+
+      // git
+      "space g g": "git_panel::ToggleFocus",
+      "space g d": "git::Diff",
+      "space g shift-d": "git::DiffBranch",
+      "space g l": "git::FileHistory",
+      "space g b": "editor::BlameHover",
+
+      // files
+      "space y": "project_panel::ToggleFocus"
+    }
+  },
+
+  // ###### VISUAL MODE ######
+  {
+    "context": "vim_mode == visual && !menu",
+    "bindings": {
+      "space f": "editor::FormatSelections"
+    }
+  },
+
+  // ###### INSERT MODE ######
+  {
+    "context": "vim_mode == insert",
+    "bindings": {
+      "ctrl-k": "editor::ShowSignatureHelp",
+      "alt--": ["editor::HandleInput", "<- "],
+      "alt->": ["editor::HandleInput", "%>% "]
+    }
+  },
+
+  // ###### TEXT OBJECTS ######
+  {
+    "context": "vim_operator == a || vim_operator == i || vim_operator == cs",
+    "bindings": {
+      "b": "vim::MiniBrackets"
+    }
+  }
+]

@@ -1,0 +1,73 @@
+// settings: Zed configuration, mirrored from nvim where possible
+{
+  // ###### GENERAL ######
+  "telemetry": {
+    "diagnostics": true,
+    "metrics": false,
+    "anthropic_retention": false
+  },
+  "session": {
+    "trust_all_worktrees": true
+  },
+  "auto_install_extensions": {
+    "catppuccin": true,
+    "catppuccin-icons": true,
+    "latex": true,
+    "lua": true,
+    "r": true,
+    "ruby": true
+  },
+
+  // ###### APPEARANCE ######
+  "theme": "Catppuccin Mocha",
+  "icon_theme": "Catppuccin Mocha",
+  "ui_font_size": 16,
+  "buffer_font_family": "CaskaydiaCove Nerd Font",
+  "buffer_font_size": 15,
+  "title_bar": {
+    "show": "never"
+  },
+  "tab_bar": {
+    "show": false
+  },
+  "toolbar": {
+    "breadcrumbs": false,
+    "quick_actions": false,
+    "selections_menu": false,
+    "agent_review": false,
+    "code_actions": false
+  },
+
+  // ###### EDITOR ######
+  "vim_mode": true,
+  "relative_line_numbers": "enabled",
+  "vertical_scroll_margin": 10,
+  "soft_wrap": "editor_width",
+  "use_smartcase_search": true,
+  "extend_comment_on_newline": false,
+  "which_key": {
+    "enabled": true,
+    "delay_ms": 0
+  },
+
+  // ###### LANGUAGES ######
+  "languages": {
+    "Ruby": {
+      "tab_size": 2
+    }
+  },
+
+  // ###### LSP ######
+  "lsp": {
+    "ruff": {
+      "initialization_options": {
+        "settings": {
+          "lineLength": 100,
+          "format": {
+            "preview": true
+          }
+        }
+      }
+    }
+  }
+}
