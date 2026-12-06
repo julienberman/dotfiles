@@ -3,6 +3,10 @@
     {
       "provider": "opencode",
       "model": "anthropic/claude-opus-5-5"
+    },
+    {
+      "provider": "codex",
+      "model": "gpt-6-astra"
     }
   ],
   "storageCleanup": {
@@ -10,6 +14,14 @@
     "worktreeOnDelete": true
   },
   "worktreesDirectory": "~/worktrees",
+  "responseStreamingMode": "turn",
+  "agentFeedback": {
+    "mode": "on-request"
+  },
+  "defaultModelSelection": {
+    "instanceId": "opencode",
+    "model": "anthropic/claude-opus-5-5"
+  },
   "projectSettingsOverrides": {
     "75cfbeda-4edd-494c-a3fe-842d78f1b3a0": {
       "defaultModelSelection": {
@@ -20,13 +32,28 @@
   },
   "projectSettingsFolded": true,
   "providerDisplayNamesMigrated": true,
+  "enableAgentDeviceAccess": true,
+  "enableDeviceSupport": true,
+  "deviceOnboardingCompleted": true,
   "githubStarPromptDismissed": true,
   "idleCompaction": "onReturn",
+  "defaultThreadEnvMode": "worktree",
+  "addProjectBaseDirectory": "~/Documents",
+  "textGenerationModelSelection": {
+    "instanceId": "opencode",
+    "model": "openai/gpt-6.1-sol",
+    "options": [
+      {
+        "id": "variant",
+        "value": "low"
+      }
+    ]
+  },
   "branchNamePrefix": "",
   "providerInstances": {
     "codex": {
       "driver": "codex",
-      "enabled": false,
+      "enabled": true,
       "config": {
         "binaryPath": "codex",
         "homePath": "",
@@ -56,6 +83,11 @@
       "driver": "opencode",
       "enabled": true,
       "usageAccess": "allowed"
+    },
+    "antigravity": {
+      "driver": "antigravity",
+      "displayName": "Antigravity",
+      "enabled": true
     }
   }
 }
