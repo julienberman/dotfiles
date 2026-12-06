@@ -5,6 +5,11 @@
       "model": "anthropic/claude-opus-5-5"
     }
   ],
+  "storageCleanup": {
+    "worktreeOnMerge": true,
+    "worktreeOnDelete": true
+  },
+  "worktreesDirectory": "~/worktrees",
   "projectSettingsOverrides": {
     "75cfbeda-4edd-494c-a3fe-842d78f1b3a0": {
       "defaultModelSelection": {
@@ -17,6 +22,7 @@
   "providerDisplayNamesMigrated": true,
   "githubStarPromptDismissed": true,
   "idleCompaction": "onReturn",
+  "branchNamePrefix": "",
   "providerInstances": {
     "codex": {
       "driver": "codex",
