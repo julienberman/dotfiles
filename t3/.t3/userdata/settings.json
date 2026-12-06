@@ -1,0 +1,126 @@
+{
+  "favorites": [
+    {
+      "provider": "opencode",
+      "model": "anthropic/claude-opus-5-5"
+    },
+    {
+      "provider": "codex",
+      "model": "gpt-6-astra"
+    }
+  ],
+  "storageCleanup": {
+    "worktreeOnMerge": true,
+    "worktreeOnDelete": true
+  },
+  "worktreesDirectory": "~/worktrees",
+  "responseStreamingMode": "turn",
+  "agentFeedback": {
+    "mode": "on-request"
+  },
+  "defaultModelSelection": {
+    "instanceId": "opencode",
+    "model": "anthropic/claude-opus-5-5"
+  },
+  "projectSettingsOverrides": {
+    "75cfbeda-4edd-494c-a3fe-842d78f1b3a0": {
+      "defaultModelSelection": {
+        "instanceId": "opencode",
+        "model": "openai/gpt-6-astra"
+      }
+    }
+  },
+  "projectSettingsFolded": true,
+  "providerDisplayNamesMigrated": true,
+  "enableAgentDeviceAccess": true,
+  "enableDeviceSupport": true,
+  "deviceOnboardingCompleted": true,
+  "githubStarPromptDismissed": true,
+  "idleCompaction": "onReturn",
+  "defaultThreadEnvMode": "worktree",
+  "addProjectBaseDirectory": "~/Documents",
+  "textGenerationModelSelection": {
+    "instanceId": "codex",
+    "model": "gpt-6-astra"
+  },
+  "branchNamePrefix": "",
+  "providerInstances": {
+    "codex": {
+      "driver": "codex",
+      "enabled": true,
+      "config": {
+        "binaryPath": "codex",
+        "homePath": "",
+        "shadowHomePath": "",
+        "customModels": []
+      }
+    },
+    "claudeAgent": {
+      "driver": "claudeAgent",
+      "enabled": false,
+      "config": {
+        "binaryPath": "claude",
+        "homePath": "",
+        "customModels": [],
+        "launchArgs": ""
+      }
+    },
+    "grok": {
+      "driver": "grok",
+      "enabled": false,
+      "config": {
+        "binaryPath": "grok",
+        "customModels": []
+      }
+    },
+    "opencode": {
+      "driver": "opencode",
+      "enabled": true,
+      "usageAccess": "allowed"
+    },
+    "antigravity": {
+      "driver": "antigravity",
+      "displayName": "Antigravity",
+      "enabled": true
+    }
+  },
+  "mcpServers": {
+    "context7": {
+      "enabled": true,
+      "transport": { "type": "http", "url": "https://mcp.context7.com/mcp" }
+    },
+    "railway": {
+      "enabled": true,
+      "transport": { "type": "stdio", "command": "railway", "args": ["mcp"] }
+    },
+    "datadog": {
+      "enabled": true,
+      "transport": { "type": "http", "url": "https://app.mintmcp.com/s/g_06B4geqJvwSnXvAXeaoZEF/mcp" }
+    },
+    "snowflake": {
+      "enabled": true,
+      "transport": { "type": "http", "url": "https://app.mintmcp.com/s/g_5p7ZEYG4iuMhd4nhCrgLnB/mcp" }
+    },
+    "metabase": {
+      "enabled": true,
+      "transport": { "type": "http", "url": "https://app.mintmcp.com/s/g_1G6A8qPPEnedfRDLJZ8JR3/mcp" }
+    },
+    "launch_darkly": {
+      "enabled": true,
+      "transport": { "type": "http", "url": "https://app.mintmcp.com/s/g_1V0uw7wkif6sdGY0qlCwiU/mcp" }
+    },
+    "semaphore": {
+      "enabled": true,
+      "transport": { "type": "http", "url": "https://app.mintmcp.com/s/g_6H2LhqCE3rSMnYqwhBK1by/mcp" }
+    },
+    "playwright": {
+      "enabled": true,
+      "transport": {
+        "type": "stdio",
+        "command": "npx",
+        "args": ["-y", "@playwright/mcp@latest", "--extension"],
+        "env": [{ "name": "PLAYWRIGHT_MCP_EXECUTABLE_PATH", "value": "/Applications/Helium.app/Contents/MacOS/Helium" }]
+      }
+    }
+  }
+}

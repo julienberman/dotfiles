@@ -1,12 +1,10 @@
 ---
 name: cleanup-worktree
-description: Clean up and close a git worktree through Herdr. Use when the user asks to delete a branch or after filing and merging a PR. Requires HERDR_ENV=1.
+description: Clean up and close a git worktree. Use when the user asks to clean up, delete, or close a branch or worktree.
 ---
 
 ## Invariants
 
-- Herdr is the sole owner of Git worktrees and worktree workspaces. Do not use an OpenCode worktree plugin or run `git worktree` commands directly.
-- Operate only when `HERDR_ENV=1`. If `HERDR_ENV` is not 1, stop and explain that worktree orchestration must run inside Herdr.
 - Treat the worktree, local branch, and remote branch as separate resources.
 - Never transfer, copy, commit, or discard uncommitted changes before cleaning up or removing a new worktree.
 - If there are any simlinks, feel free to discard them, so long as the underling data and files remain intact
@@ -46,6 +44,7 @@ is_linked_worktree="$(
     jq -er '.is_linked_worktree'
 )"
 ```
+
 ### 2. Check For Local Changes
 - Check tracked and untracked changes.
 - If the git status is non-empty, stop.
