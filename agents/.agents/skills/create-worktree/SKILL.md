@@ -4,6 +4,7 @@ description: Create or open a git worktree through Herdr. Use when the user asks
 ---
 
 # Create worktree
+
 - Operate only when `HERDR_ENV=1`. Otherwise, stop and explain that worktree orchestration must run inside Herdr.
 - Before creating a worktree, check whether a worktree for this branch already exists. If it does, skip the worktree creation flow, and simply open and focus the existing worktree.
 - Do not create a duplicate checkout or session unless the user explicitly asks for one.
