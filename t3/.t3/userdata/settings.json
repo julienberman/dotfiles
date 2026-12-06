@@ -40,14 +40,8 @@
   "defaultThreadEnvMode": "worktree",
   "addProjectBaseDirectory": "~/Documents",
   "textGenerationModelSelection": {
-    "instanceId": "opencode",
-    "model": "openai/gpt-6.1-sol",
-    "options": [
-      {
-        "id": "variant",
-        "value": "low"
-      }
-    ]
+    "instanceId": "codex",
+    "model": "gpt-6-astra"
   },
   "branchNamePrefix": "",
   "providerInstances": {
