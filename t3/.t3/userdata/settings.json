@@ -91,18 +91,41 @@
     }
   },
   "mcpServers": {
-    "context7": {},
-    "railway": {},
-    "datadog": {},
-    "snowflake": {},
-    "metabase": {},
-    "launch_darkly": {},
-    "semaphore": {},
-    "playwright": {},
-      "command": "npx",
-      "args": ["-y", "@playwright/mcp@latest", "--extension"],
-      "environment": {
-        "PLAYWRIGHT_MCP_EXECUTABLE_PATH": "/Applications/Helium.app/Contents/MacOS/Helium"
+    "context7": {
+      "enabled": true,
+      "transport": { "type": "http", "url": "https://mcp.context7.com/mcp" }
+    },
+    "railway": {
+      "enabled": true,
+      "transport": { "type": "stdio", "command": "railway", "args": ["mcp"] }
+    },
+    "datadog": {
+      "enabled": true,
+      "transport": { "type": "http", "url": "https://app.mintmcp.com/s/g_06B4geqJvwSnXvAXeaoZEF/mcp" }
+    },
+    "snowflake": {
+      "enabled": true,
+      "transport": { "type": "http", "url": "https://app.mintmcp.com/s/g_5p7ZEYG4iuMhd4nhCrgLnB/mcp" }
+    },
+    "metabase": {
+      "enabled": true,
+      "transport": { "type": "http", "url": "https://app.mintmcp.com/s/g_1G6A8qPPEnedfRDLJZ8JR3/mcp" }
+    },
+    "launch_darkly": {
+      "enabled": true,
+      "transport": { "type": "http", "url": "https://app.mintmcp.com/s/g_1V0uw7wkif6sdGY0qlCwiU/mcp" }
+    },
+    "semaphore": {
+      "enabled": true,
+      "transport": { "type": "http", "url": "https://app.mintmcp.com/s/g_6H2LhqCE3rSMnYqwhBK1by/mcp" }
+    },
+    "playwright": {
+      "enabled": true,
+      "transport": {
+        "type": "stdio",
+        "command": "npx",
+        "args": ["-y", "@playwright/mcp@latest", "--extension"],
+        "env": [{ "name": "PLAYWRIGHT_MCP_EXECUTABLE_PATH", "value": "/Applications/Helium.app/Contents/MacOS/Helium" }]
       }
     }
   }
