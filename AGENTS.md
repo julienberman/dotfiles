@@ -9,7 +9,7 @@ Personal dotfiles repository managed with **GNU Stow**. Each top-level directory
 Consistently use Catppuccin Mocha for all tools, unless otherwise specified.
 
 ## Organization
-/agents # harness-agnostic agent skills (~/.agents/skills)
+/agents # harness-agnostic agent instructions and skills (~/.agents/AGENTS.md, ~/.agents/skills)
 /backgrounds # pngs for desktop background 
 /clipse # 
 /ghostty # terminal emulator
