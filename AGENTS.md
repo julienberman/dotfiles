@@ -33,6 +33,7 @@ Consistently use Catppuccin Mocha for all tools, unless otherwise specified.
 /wofi # Application launcher for wayland
 /yazi # Terminal file manager
 /zathura # Minimal pdf document viewer 
+/zed # Zed editor config (settings and keymaps mirrored from nvim)
 
 ## Commands
 
