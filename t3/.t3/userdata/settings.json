@@ -13,7 +13,7 @@
     "worktreeOnMerge": true,
     "worktreeOnDelete": true
   },
-  "worktreesDirectory": "~/worktrees",
+  "worktreesDirectory": "~/code/worktrees",
   "defaultTheme": "catppuccin",
   "defaultThemeSetAt": "2026-12-06",
   "defaultAppearance": "dark",
@@ -42,7 +42,7 @@
   "githubStarPromptDismissed": true,
   "idleCompaction": "onReturn",
   "defaultThreadEnvMode": "worktree",
-  "addProjectBaseDirectory": "~/Documents",
+  "addProjectBaseDirectory": "~/code",
   "textGenerationModelSelection": {
     "instanceId": "codex",
     "model": "gpt-6-astra"
