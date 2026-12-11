@@ -34,7 +34,25 @@ create_json="$(
 )"
 ```
 
-### Switch to new worktree
+### Copy `.worktreeinclude` files
+
+***Skip this step if `$root/.worktreeinclude` does not exist***
+
+Copy files that match `.worktreeinclude` and are also gitignored. Never overwrite tracked files.
+
+```bash
+worktree_path="$(printf '%s' "$create_json" | jq -er '.result.worktree.path')"
+
+if [ -f "$root/.worktreeinclude" ]; then
+  git -C "$root" ls-files -z --others --ignored --exclude-from=.worktreeinclude |
+    git -C "$root" check-ignore -z --stdin |
+    tar -C "$root" --null -T - -cf - |
+    tar -C "$worktree_path" -xf -
+fi
+```
+
+### Start opencode in the background
+
 - If the worktree is not yet open:
 ```bash
 herdr worktree open --cwd "$root" --branch "$branch" --label "$branch" --no-focus --json
