@@ -199,5 +199,10 @@ return {
 				cwd = vim.fn.expand("~/.config/tmux"),
 			})
 		end, { desc = "[S]earch [T]mux config files" })
+		vim.keymap.set("n", "<leader>sa", function()
+			builtin.find_files({
+				cwd = vim.fn.expand("~/.agents"),
+			})
+		end, { desc = "[S]earch [A]gents files" })
 	end,
 }
