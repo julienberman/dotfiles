@@ -13,7 +13,7 @@ description: Create or open a git worktree through Herdr. Use when the user asks
 ### Create the worktree with Herdr
 - If the branch already exists:
 ```bash
-create_json="$(
+herdr_json="$(
   herdr worktree create \
     --cwd "$root" \
     --branch "$branch" \
@@ -24,7 +24,7 @@ create_json="$(
 ```
 - If the branch does not yet exist, prompt the user for the base branch:
 ```bash
-create_json="$(
+herdr_json="$(
   herdr worktree create \
     --cwd "$root" \
     --branch "$branch" \
@@ -42,7 +42,7 @@ create_json="$(
 Copy files that match `.worktreeinclude` and are also gitignored. Never overwrite tracked files.
 
 ```bash
-worktree_path="$(printf '%s' "$create_json" | jq -er '.result.worktree.path')"
+worktree_path="$(printf '%s' "$herdr_json" | jq -er '.result.worktree.path')"
 
 if [ -f "$root/.worktreeinclude" ]; then
   git -C "$root" ls-files -z --others --ignored --exclude-from=.worktreeinclude |
