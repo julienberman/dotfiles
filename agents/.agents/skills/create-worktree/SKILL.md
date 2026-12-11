@@ -6,7 +6,7 @@ description: Create or open a git worktree through Herdr. Use when the user asks
 # Create worktree
 
 - Operate only when `HERDR_ENV=1`. Otherwise, stop and explain that worktree orchestration must run inside Herdr.
-- Before creating a worktree, check whether a worktree for this branch already exists. If it does, skip the worktree creation flow, and simply open and focus the existing worktree.
+- Before creating a worktree, check whether a worktree for this branch already exists. If it does, skip the worktree creation flow, and simply open the existing worktree.
 - Do not create a duplicate checkout or session unless the user explicitly asks for one.
 - Uncommitted changes should remain in the current worktree.
 
@@ -29,6 +29,7 @@ create_json="$(
     --cwd "$root" \
     --branch "$branch" \
     --label "$branch" \
+    --base "$base" \
     --no-focus \
     --json
 )"
@@ -53,24 +54,24 @@ fi
 
 ### Start opencode in the background
 
-- If the worktree is not yet open:
-```bash
-herdr worktree open --cwd "$root" --branch "$branch" --label "$branch" --no-focus --json
-```
+- If the worktree exists but is not open:
 
-- Retrieve workspace and pane IDs from Herdr's JSON:
 ```bash
-workspace_id="$(
-  printf '%s' "$create_json" |
-    jq -er '.result.workspace.workspace_id'
-)"
-
-pane_id="$(
-  printf '%s' "$create_json" |
-    jq -er '.result.root_pane.pane_id'
+herdr_json="$(
+  herdr worktree open \
+    --cwd "$root" \
+    --branch "$branch" \
+    --label "$branch" \
+    --no-focus \
+    --json
 )"
 ```
-Start OpenCode:
+
+- If `.result.already_open` is `true`, stop. The workspace is already running.
+
 ```bash
-herdr pane run "$pane_id" opencode
+if [ "$(printf '%s' "$herdr_json" | jq -r '.result.already_open // false')" = "false" ]; then
+  pane_id="$(printf '%s' "$herdr_json" | jq -er '.result.root_pane.pane_id')"
+  herdr pane run "$pane_id" opencode
+fi
 ```
