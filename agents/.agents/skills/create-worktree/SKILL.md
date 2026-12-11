@@ -52,8 +52,7 @@ pane_id="$(
     jq -er '.result.root_pane.pane_id'
 )"
 ```
-Start OpenCode and focus the workspace:
+Start OpenCode:
 ```bash
-herdr pane run "$pane_id" opencode --agent plan
-herdr workspace focus "$workspace_id"
+herdr pane run "$pane_id" opencode
 ```
