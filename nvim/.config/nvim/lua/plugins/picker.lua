@@ -204,5 +204,12 @@ return {
 				cwd = vim.fn.expand("~/.agents"),
 			})
 		end, { desc = "[S]earch [A]gents files" })
+        vim.keymap.set("n", "<leader>sj", function()
+            local jai = vim.fn.resolve(vim.fn.expand("~/.local/bin/jai"))
+            builtin.find_files({
+                cwd = vim.fn.fnamemodify(jai, ":h:h") .. "/how_to",
+                prompt_title = "Jai docs",
+            })
+        end, { desc = "[S]earch [J]ai docs" })
 	end,
 }
