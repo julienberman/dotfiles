@@ -3,7 +3,7 @@
 Guidelines for AI coding agents working in this dotfiles repository.
 
 ## Repository Overview
-Personal dotfiles repository managed with **GNU Stow**. Each top-level directory is a package that symlinks to `$HOME`. Supports MacOS and Arch Linux.
+Personal dotfiles repository managed with **GNU Stow**. Most top-level directories are packages that symlink to `$HOME`. Supports MacOS and Arch Linux.
 
 ## Theme
 Consistently use Catppuccin Mocha for all tools, unless otherwise specified.
@@ -22,6 +22,7 @@ Consistently use Catppuccin Mocha for all tools, unless otherwise specified.
 /hyprsunset # blue light filter for hyprland 
 /ipython # interactive python shell config (startup scripts, etc.)
 /nvim # Neovim editor config (keymaps, plugins, LSP settings, etc.)
+/obsidian # Vault configuration (copy manually, do not stow)
 /opencode # Settings for AI assistant CLI tool
 /visidata # VisiData configuration
 /skhd # Hotkey daemon for MacOS (keybindings)

@@ -1,0 +1,27 @@
+set clipboard=unnamedplus
+
+nmap <Esc> :nohlsearch<CR>
+nnoremap <C-u> <C-u>zz
+nnoremap <C-d> <C-d>zz
+
+exmap focusleft obcommand editor:focus-left
+exmap focusdown obcommand editor:focus-bottom
+exmap focusup obcommand editor:focus-top
+exmap focusright obcommand editor:focus-right
+nmap <C-h> :focusleft<CR>
+nmap <C-j> :focusdown<CR>
+nmap <C-k> :focusup<CR>
+nmap <C-l> :focusright<CR>
+
+exmap tabnext obcommand workspace:next-tab
+exmap tabprev obcommand workspace:previous-tab
+nmap <Tab> :tabnext<CR>
+nmap <S-Tab> :tabprev<CR>
+
+exmap findfile obcommand switcher:open
+exmap grepvault obcommand global-search:open
+exmap renamefile obcommand workspace:edit-file-title
+unmap <Space>
+nmap <Space>sf :findfile<CR>
+nmap <Space>sg :grepvault<CR>
+nmap <Space>rn :renamefile<CR>
