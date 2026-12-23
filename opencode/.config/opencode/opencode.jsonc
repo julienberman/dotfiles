@@ -61,10 +61,10 @@
             },
             "playwright": {
                 "type": "local",
-                "command": ["npx", "-y", "@playwright/mcp@latest", "--extension"],
-                "environment": {
-                    "PLAYWRIGHT_MCP_EXECUTABLE_PATH": "/Applications/Helium.app/Contents/MacOS/Helium"
-                }
+                "command": [
+                    "npx", "-y", "@playwright/mcp@latest",
+                    "--cdp-endpoint", "remote-debugging://chromium?userDataDir={env:HOME}/Library/Application Support/net.imput.helium"
+                ]
             }
         }
     }
