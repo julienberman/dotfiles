@@ -31,6 +31,16 @@ stow -t "$HOME" [package]
 ```
 
 
+### Codex and OpenCode
+
+Both tools read `~/.agents/skills/`. Each package links its global `AGENTS.md` to `agents/.agents/AGENTS.md`.
+
+```sh
+stow --no-folding -t "$HOME" agents codex opencode
+```
+
+Keep `~/.codex` as a real directory so credentials and session data stay outside the repository. Back up existing config files before replacing them. The Codex package tracks desktop preferences, plugin selections, and MCP servers. Run `codex mcp login <name>` for each server that requires OAuth.
+
 ### Neovim Notes
 
 Here are notes to myself of things to work on in order to use my neovim config more efficiently.

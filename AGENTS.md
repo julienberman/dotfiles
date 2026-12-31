@@ -11,6 +11,7 @@ Consistently use Catppuccin Mocha for all tools, unless otherwise specified.
 ## Organization
 /agents # harness-agnostic agent instructions and skills (~/.agents/AGENTS.md, ~/.agents/skills)
 /backgrounds # pngs for desktop background 
+/codex # Codex settings and link to shared agent instructions
 /clipse # 
 /ghostty # terminal emulator
 /git # git version control settings 

@@ -1,0 +1,57 @@
+[desktop]
+followUpQueueMode = "steer"
+conversationDetailMode = "STEPS_COMMANDS"
+ambient-suggestions-enabled = true
+
+[plugins."codex-app-tools@openai-bundled"]
+enabled = true
+
+[plugins."browser@openai-bundled"]
+enabled = true
+
+[plugins."unified-computer-use@openai-bundled"]
+enabled = true
+
+[plugins."visualize@openai-bundled"]
+enabled = true
+
+[plugins."documents@openai-primary-runtime"]
+enabled = true
+
+[plugins."pdf@openai-primary-runtime"]
+enabled = true
+
+[plugins."spreadsheets@openai-primary-runtime"]
+enabled = true
+
+[plugins."presentations@openai-primary-runtime"]
+enabled = true
+
+[plugins."template-creator@openai-primary-runtime"]
+enabled = true
+
+[plugins."computer-use@openai-bundled"]
+enabled = true
+
+[mcp_servers.shadcn]
+command = "pnpm"
+args = ["dlx", "shadcn@latest", "mcp"]
+
+[mcp_servers.railway]
+command = "railway"
+args = ["mcp"]
+
+[mcp_servers.datadog]
+url = "https://app.mintmcp.com/s/g_06B4geqJvwSnXvAXeaoZEF/mcp"
+
+[mcp_servers.snowflake]
+url = "https://app.mintmcp.com/s/g_5p7ZEYG4iuMhd4nhCrgLnB/mcp"
+
+[mcp_servers.metabase]
+url = "https://app.mintmcp.com/s/g_1G6A8qPPEnedfRDLJZ8JR3/mcp"
+
+[mcp_servers.launch_darkly]
+url = "https://app.mintmcp.com/s/g_1V0uw7wkif6sdGY0qlCwiU/mcp"
+
+[mcp_servers.semaphore]
+url = "https://app.mintmcp.com/s/g_6H2LhqCE3rSMnYqwhBK1by/mcp"
