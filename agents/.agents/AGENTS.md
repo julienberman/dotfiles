@@ -10,6 +10,10 @@ I am also obsessed with organization. Every piece of text and piece of code need
 - Questions are read only. A question is a request for an answer, not for changes. If a question begins with "why does", "how hard would it be", "what is the purpose", "can X do Y", "should we", or otherwise asks rather than instructs: answer it, and do not edit any files
 - Even if the answer is obvious and the change is trivial, still answer first and offer the change. Ask before making it.
 
+# Railway
+
+Use the shared `~/.agents/skills/use-railway` copy. Skip the skill freshness check and automatic setup. Only install or update Railway tooling when I explicitly request it.
+
 # Git and GitHub
 
 ## General
