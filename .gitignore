@@ -1,6 +1,9 @@
 *.DS_Store
 tmux/.config/tmux/plugins/
 *.sqlite
+codex/.codex/*
+!codex/.codex/AGENTS.md
+!codex/.codex/config.toml
 herdr/.config/herdr/.plugins.lock
 herdr/.config/herdr/*.log
 herdr/.config/herdr/session.json
