@@ -1,3 +1,6 @@
+[features]
+omit_skill_descriptions = false
+
 [desktop]
 followUpQueueMode = "steer"
 conversationDetailMode = "STEPS_COMMANDS"
